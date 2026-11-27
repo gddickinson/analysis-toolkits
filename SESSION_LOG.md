@@ -1,5 +1,9 @@
 # Session log
 
+## 2026-11-27: published
+- Public repo + GitHub Pages for all ten. First showcase run failed: `--out site` was relative while each toolkit's
+  build runs in its own folder; `build()` now resolves `out`/`src_dir`. Live: 9 toolkits, 191 tools.
+
 ## 2026-11-27: nine toolkits and the showcase
 - Wrote a shared toolkit template (tool registry -> CLI, FastAPI web app with auto-generated tool pages, tooltips and
   help panels, static demo export, contract tests, Playwright smoke test) and scaffolded nine toolkits from it in
