@@ -28,11 +28,18 @@ site and the tests are generated from it. Every demo reports how close the metho
 
 The toolkits must sit next to this folder (as sibling checkouts). Then:
 
+```bash
+./start.sh                    # builds site/ if missing, serves http://127.0.0.1:8279 and opens it
+./stop.sh                     # stops it
+./app.sh status               # also: ./app.sh start | stop | restart  [--port N] [--open]
 ```
-pip install -r requirements-web.txt
-python scripts/build_showcase.py          # builds site/ (each toolkit's static site + index), ~25 MB
-python run_web.py                         # serves it on http://127.0.0.1:8279
-```
+
+The first start uses `$PYTHON`, `./.venv` or `python3` if it has the packages in `requirements-web.txt`;
+otherwise it creates `./.venv` and installs them (about a minute). The server runs in the background (log:
+`.run/web.log`); `./stop.sh` also stops one the Project Hub started from this folder. In a terminal or on Windows:
+`pip install -r requirements-web.txt` then `python run_web.py` (Ctrl-C stops it).
+
+To rebuild by hand: `python scripts/build_showcase.py` (builds site/: each toolkit's static site + index, ~25 MB).
 
 `--only fluorescence-toolkit ...` builds a subset; `--src DIR` points at another folder of checkouts.
 `.github/workflows/pages.yml` clones every toolkit and publishes the showcase to GitHub Pages once the repositories
