@@ -1,0 +1,9 @@
+/* Showcase page styles (theme in style.css, the shared kit). */
+:root { --accent:#3ee8ff; --accent2:#ff3fa4; --accent3:#c3ff3d; --glow:rgba(62,232,255,.13); }
+button, .btn, .seg button.on { color:#041016; }
+html { scroll-behavior:smooth; } h2 { scroll-margin-top:80px; }
+.kit p { margin:8px 0 0; } .kit .btn { margin-top:12px; }
+.seg { margin:0 0 14px; } #role { max-width:420px; margin-bottom:14px; }
+td a { font-weight:600; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+.card .tag { display:inline-block; font-size:11px; margin:6px 4px 0 0; color:var(--accent3); }

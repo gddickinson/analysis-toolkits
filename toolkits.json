@@ -1,0 +1,14 @@
+{
+  "_doc": "The toolkits in the showcase, in display order. folder = sibling folder name (also the GitHub repo name).",
+  "toolkits": [
+    {"folder": "fluorescence-toolkit", "pkg": "fluorkit", "field": "Imaging", "port": 8270},
+    {"folder": "smlm-tirf-toolkit", "pkg": "smlmkit", "field": "Imaging", "port": 8271},
+    {"folder": "volume-imaging-toolkit", "pkg": "volkit", "field": "Imaging", "port": 8272},
+    {"folder": "em-toolkit", "pkg": "emkit", "field": "Imaging", "port": 8273},
+    {"folder": "genomics-toolkit", "pkg": "genokit", "field": "Omics", "port": 8274},
+    {"folder": "transcriptomics-toolkit", "pkg": "txkit", "field": "Omics", "port": 8275},
+    {"folder": "protein-structure-toolkit", "pkg": "protkit", "field": "Structure", "port": 8276},
+    {"folder": "assay-analytics-toolkit", "pkg": "assaykit", "field": "Assays", "port": 8277},
+    {"folder": "llm-evals-toolkit", "pkg": "evalkit", "field": "AI", "port": 8278}
+  ]
+}

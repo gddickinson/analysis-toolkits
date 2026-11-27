@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analysis Toolkits</title>
+<meta name="description" content="Nine open scientific analysis toolkits built with Claude Code: fluorescence, single-molecule and super-resolution, light-sheet, electron microscopy, genomics, transcriptomics, protein structure, assays and LLM evaluation.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top"><span class="mark"></span>Toolkits</a>
+  <nav class="groups">
+    <a href="#kits">Toolkits</a><a href="#roles">By role</a><a href="#all">All tools</a><a href="#how">How they were built</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <p class="kicker">Open scientific analysis software · built with Claude Code</p>
+    <h1 class="glow">Analysis Toolkits</h1>
+    <p class="lead">Nine toolkits for everyday and cutting-edge analysis across microscopy, omics, structural biology, assays and AI
+      evaluation. Every tool explains itself, runs on synthetic data with a known answer, and reports how close it gets.</p>
+  </section>
+  <div class="tiles" id="tiles"></div>
+  <h2 id="kits">Toolkits</h2>
+  <div class="seg" id="fields" role="group" aria-label="Filter by field"></div>
+  <div class="grid wide" id="cards"></div>
+  <h2 id="roles">By role</h2>
+  <p class="mute">Pick a job role to see the toolkits and worked workflows that cover its day-to-day analysis.</p>
+  <select id="role" aria-label="Job role"></select>
+  <div id="rolehits"></div>
+  <h2 id="all">All tools</h2>
+  <div class="row"><div><label for="q">Search every tool</label><input id="q" placeholder="e.g. tracking, CTF, IC50, pseudotime"></div>
+    <div><label for="lvl">Level</label><select id="lvl"><option value="">All</option><option value="routine">Routine</option><option value="advanced">Advanced</option></select></div></div>
+  <div class="scroll"><table id="tbl"><thead><tr><th>Tool</th><th>Toolkit</th><th>Area</th><th>Level</th><th>What it does</th></tr></thead><tbody></tbody></table></div>
+  <h2 id="how">How they were built</h2>
+  <div class="two">
+    <div class="panel"><h3>One architecture, nine fields</h3>
+      <p>Each toolkit is a Python package whose tools are declared once in a registry: parameters with tooltip text, help
+        (what it does, when to use it, how it works, pitfalls), a synthetic demo with ground truth and references. The command
+        line, the local web app, this static demo and the tests are all generated from that registry.</p></div>
+    <div class="panel"><h3>Honest validation</h3>
+      <p>Every demo reports accuracy against the known answer (recall, error, recovered rate constants...). The numbers in each
+        toolkit's Methods page were measured by running the code, and the tests check them.</p></div>
+    <div class="panel"><h3>Built with Claude Code</h3>
+      <p>Designed and directed by George Dickinson, written with Claude Code (Anthropic): a demonstration of how quickly
+        AI-assisted development can produce documented, tested scientific tools in fields old and new.</p></div>
+    <div class="panel"><h3>Use them</h3>
+      <p>Each toolkit runs locally (<code>python run_web.py</code>), from the command line or from Python, on your own files.
+        These pages are static demos: results were precomputed by the Python code.</p></div>
+  </div>
+</main>
+<footer class="foot">Analysis Toolkits · MIT licence · <span id="count"></span></footer>
+<script type="module" src="showcase.js"></script>
+</body>
+</html>

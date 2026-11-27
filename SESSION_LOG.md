@@ -1,0 +1,10 @@
+# Session log
+
+## 2026-11-27: nine toolkits and the showcase
+- Wrote a shared toolkit template (tool registry -> CLI, FastAPI web app with auto-generated tool pages, tooltips and
+  help panels, static demo export, contract tests, Playwright smoke test) and scaffolded nine toolkits from it in
+  sibling folders; each was then built out (tools, synthetic demos with ground truth, tests, docs).
+- Totals: 191 tools (120 routine, 71 advanced), 54 workflows, 1,242 tests passing; ruff clean; no file >= 500 lines.
+- This repo: `scripts/build_showcase.py` (all nine built into one 24.6 MB site), `showcase/` page + local app
+  (port 8279), Pages workflow, tests (3 pass). Browser check: index, four toolkit pages, phone width: no errors.
+- Nothing committed or pushed; no GitHub repositories created (George's call, including which go public).
