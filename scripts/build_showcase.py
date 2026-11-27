@@ -41,6 +41,7 @@ def build_one(entry: dict, out: Path, src_dir: Path) -> dict:
 
 
 def build(out: Path, only: list[str] | None = None, src_dir: Path = ROOT.parent) -> list[dict]:
+    out, src_dir = Path(out).resolve(), Path(src_dir).resolve()  # each toolkit's build runs in its own folder
     out.mkdir(parents=True, exist_ok=True)
     done, failed = [], []
     for e in load_list():
